@@ -1,1 +1,1 @@
-SmsManager - https://developer.android.com/reference/android/telephony/SmsManager.html
+SmsManager javadoc- https://developer.android.com/reference/android/telephony/SmsManager.html
